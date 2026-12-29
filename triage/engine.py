@@ -83,6 +83,10 @@ def priority_of(category, info, flags, serious):
         if info["urgency"] or flags["accusation"]:
             return "urgent", "An unhappy customer who may not wait."
         return "high", "Complaints go near the top."
+    if category == "needs_human" and flags["sounds_like_complaint"]:
+        if info["urgency"] or flags["accusation"]:
+            return "urgent", "It may be an unhappy customer who may not wait."
+        return "high", "It may be a complaint."
     if category == "change_cancel":
         return "high", "Needs an answer before the parcel leaves."
     if category == "payment" and flags["payment_claimed"]:
@@ -142,6 +146,7 @@ def triage(text, sender="", category=None, classifier=None):
         "delivery_general": chosen == "delivery" and not info["order_number"] and not (
             {"asks where the parcel is", "says it has not arrived", "mentions the parcel"} & reasons)
             and bool(info["city"] or {"asks about delivery terms", "asks where you deliver"} & reasons),
+        "sounds_like_complaint": scores["complaint"] >= 4,
         "overdue": "says it has not arrived" in reasons,
         "accusation": "accuses the shop of cheating" in reasons,
         "damaged": "says the item is damaged" in reasons or "says the wrong item came" in reasons,

@@ -26,6 +26,10 @@ class WithAModel(unittest.TestCase):
         for text in ("I will go to consumer court", "[voice note 0:42]", "مجھے دو سوٹ چاہییں", "60 suits chahiye", "don't cancel my order 1039"):
             self.assertEqual(triage(text, classifier=always("new_order", 0.99))["category"], "needs_human", text)
 
+    def test_a_complaint_the_model_doubts_still_comes_early(self):
+        r = triage("ye fraud hai kya?? paise wapis karo jaldi", classifier=always("complaint", 0.4))
+        self.assertEqual((r["category"], r["priority"]), ("needs_human", "urgent"))
+
     def test_a_person_still_has_the_last_word(self):
         r = triage("ok", category="payment", classifier=always("new_order"))
         self.assertEqual((r["category"], r["by_model"]), ("payment", False))
