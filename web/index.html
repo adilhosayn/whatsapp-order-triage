@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Order triage demo</title>
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header>
+  <div class="brand">
+    <h1>Order triage</h1>
+    <p>Gulmohar Store, a made up shop. Sample messages only. Nothing here is sent to anyone.</p>
+  </div>
+  <div class="top-actions">
+    <button type="button" id="reset" class="quiet">Reset samples</button>
+    <button type="button" id="open-paste" class="bright">Paste messages</button>
+  </div>
+</header>
+
+<nav aria-label="Filters">
+  <div id="categories" class="chips" role="group" aria-label="Category"></div>
+  <div class="tools">
+    <label class="sr" for="search">Search messages</label>
+    <input id="search" type="search" placeholder="Search name, text or order">
+    <label class="sr" for="priority">Priority</label>
+    <select id="priority">
+      <option value="">Any priority</option><option value="urgent">Urgent</option>
+      <option value="high">High</option><option value="normal">Normal</option><option value="low">Low</option>
+    </select>
+    <label class="sr" for="status">Status</label>
+    <select id="status">
+      <option value="waiting">Waiting for review</option><option value="approved">Reply approved</option>
+      <option value="done">Done</option><option value="">All</option>
+    </select>
+  </div>
+</nav>
+
+<main>
+  <section id="list" aria-label="Queue"></section>
+  <section id="detail" aria-label="Message details" tabindex="-1"></section>
+</main>
+
+<dialog id="paste" aria-labelledby="paste-title">
+  <form method="dialog" id="paste-form">
+    <h2 id="paste-title">Paste messages</h2>
+    <p>Paste one message, or a block copied from a chat with times and names. Please use made up messages.</p>
+    <label for="paste-text">Message</label>
+    <textarea id="paste-text" rows="7" placeholder="Salam, 2 kurti chahiye medium size"></textarea>
+    <label for="paste-sender">Profile name or number, if you have it</label>
+    <input id="paste-sender" maxlength="60">
+    <p id="paste-error" class="error" role="alert"></p>
+    <div class="row">
+      <button type="submit" class="main">Sort it</button>
+      <button type="button" id="close-paste" class="plain">Close</button>
+    </div>
+  </form>
+</dialog>
+<div id="toast" role="status"></div>
+<script src="/app.js"></script>
+</body>
+</html>
