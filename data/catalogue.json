@@ -1,0 +1,18 @@
+{
+  "shop": "Gulmohar Store",
+  "note": "A made up shop. Products and prices are invented for this demo.",
+  "items": [
+    {"id": "lawn_suit", "name": "3 piece lawn suit", "price": 4500, "sizes": [],
+     "aliases": ["3 piece lawn suits?", "3 ?(?:piece|pc|pcs) (?:suits?|joray?|jora)", "three piece (?:lawn )?suits?", "lawn (?:ka |ke |k )?(?:suits?|joray?|jora)", "lawn 3 ?(?:piece|pc)", "3 ?(?:piece|pc)", "suits?", "joray?", "lawn"]},
+    {"id": "cotton_kurti", "name": "cotton kurti", "price": 2200, "sizes": ["S", "M", "L", "XL"],
+     "aliases": ["cotton kurt(?:is|iyan|iyaan|i)", "kurt(?:is|iyan|iyaan|i|ies)"]},
+    {"id": "khussa", "name": "khussa", "price": 1800, "sizes": ["36", "37", "38", "39", "40", "41"],
+     "aliases": ["khuss?a(?:s|y)?", "khuss?ay", "khuss?e"]},
+    {"id": "shawl", "name": "winter shawl", "price": 3200, "sizes": [],
+     "aliases": ["(?:winter |garam )?shawls?", "(?:garam )?chadd?ar(?:s|ein)?"]},
+    {"id": "dupatta", "name": "chiffon dupatta", "price": 950, "sizes": [],
+     "aliases": ["(?:chiffon )?dupatt?(?:as?|ay|e)"]},
+    {"id": "jhumka", "name": "jhumka pair", "price": 650, "sizes": [],
+     "aliases": ["jhumk(?:as?|ay|e|i)", "ear ?rings?"]}
+  ]
+}

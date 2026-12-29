@@ -1,0 +1,22 @@
+[
+ {"sender":"Fatima","expect":"new_order","items":[["cotton_kurti",3],["dupatta",1]],"text":"hello! can u send me 3 kurtis size large and one dupatta. Fatima here, house 22 street 3 F-10 Islamabad, 0300 0000101"},
+ {"sender":"Owais","expect":"new_order","items":[["shawl",1]],"text":"bhai ek shawl pack karwa dein brown color, COD, Peshawar saddar"},
+ {"sender":"Hira","expect":"new_order","items":[["jhumka",4]],"text":"jhumkay 4 pair lene hain shaadi se pehle mil jayen ge?"},
+ {"sender":"Tahir","expect":"payment","items":[],"text":"I have sent 2200 through easypaisa, please confirm"},
+ {"sender":"Sidra","expect":"payment","items":[],"text":"paise bhej diye hain screenshot dekh lein"},
+ {"sender":"Junaid","expect":"payment","items":[],"text":"advance dena hoga ya cod ho jaye ga"},
+ {"sender":"Komal","expect":"delivery","items":[],"text":"mera parcel kahan pohancha? order 1052"},
+ {"sender":"Adeel","expect":"delivery","items":[],"text":"Any update on my order please, its been a week"},
+ {"sender":"Noor","expect":"delivery","items":[],"text":"Gujranwala mein delivery kitne din mein ho jati hai"},
+ {"sender":"Sadia","expect":"change_cancel","items":[],"text":"address ghalat likh diya tha order 1049 mein, sahi wala bhejti hun"},
+ {"sender":"Imran","expect":"change_cancel","items":[],"text":"I dont want the order anymore, plz cancel it"},
+ {"sender":"Bushra","expect":"change_cancel","items":[["dupatta",1]],"text":"order 1047 mein aik dupatta bhi daal dein"},
+ {"sender":"Asma","expect":"complaint","items":[["khussa",null]],"text":"khussa ka sole pehle din hi nikal gaya, itni bekar quality"},
+ {"sender":"Waqas","expect":"complaint","items":[["cotton_kurti",1],["cotton_kurti",2]],"text":"I ordered 2 kurtis but only 1 kurti was in the box"},
+ {"sender":"Rimsha","expect":"complaint","items":[["lawn_suit",null]],"text":"suit dhone ke baad sikur gaya hai, ab kya karun"},
+ {"sender":"Talha","expect":"product_question","items":[["shawl",null]],"text":"shawl ki price?"},
+ {"sender":"Anum","expect":"product_question","items":[["cotton_kurti",null]],"text":"XL mein kurti hai aap ke paas?"},
+ {"sender":"Yasir","expect":"needs_human","items":[],"text":"uncle ne kaha tha aap se baat ho gayi hai"},
+ {"sender":"Laiba","expect":"needs_human","items":[],"text":"?"},
+ {"sender":"Moiz","expect":"needs_human","items":[],"text":"please ask the owner to ring me, its about the rent of the shop"}
+]
