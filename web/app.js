@@ -85,7 +85,7 @@ function drawList() {
 function highlighted(item) {
   const spans = [];
   const lower = item.text.toLowerCase();
-  for (const { match } of item.why) {
+  for (const { match } of item.by_model ? [] : item.why) {
     const at = match ? lower.indexOf(match.toLowerCase()) : -1;
     if (at >= 0 && !spans.some(([s, e]) => at < e && s < at + match.length)) spans.push([at, at + match.length]);
   }
@@ -150,6 +150,8 @@ function drawDetail() {
     el("h3", { textContent: human ? "Why a person should read this" : "Why it landed here" }),
     item.set_by_person
       ? el("p", { className: "lead", textContent: "You chose this category." })
+      : item.by_model && !human
+        ? el("p", { className: "lead", textContent: "The trained model chose this. It cannot point to the exact words it used." })
       : el("ul", {}, ...(human ? item.human_reasons.map((r) => `It ${r}.`) : item.why.map((w) => `It ${w.reason}.`)).map((t) => el("li", { textContent: t }))),
     item.best_guess && !item.set_by_person && el("p", { className: "hint", textContent: `The closest match was ${item.best_guess.toLowerCase()}.` }),
     item.also.length > 0 && !human && el("p", { className: "hint", textContent: `It may also be about: ${item.also.join(", ").toLowerCase()}.` }),

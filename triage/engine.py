@@ -96,8 +96,13 @@ def priority_of(category, info, flags, serious):
     return "normal", "Nothing urgent found."
 
 
-def triage(text, sender="", category=None):
-    """category is set only when a person has corrected the tool."""
+def triage(text, sender="", category=None, classifier=None):
+    """category is set only when a person has corrected the tool.
+
+    classifier is the optional trained model. It takes a message and returns
+    (category, score, cutoff). It replaces the phrase score only: the checks that
+    send serious, unreadable or very large messages to a person always run first.
+    """
     text = text.strip()
     info = extract(text, sender)
     scores, why, keep = score(text, info)
@@ -120,7 +125,15 @@ def triage(text, sender="", category=None):
         human.append("asks you not to cancel, so read it closely")
     if any((i["quantity"] or 0) > BULK_QUANTITY for i in info["items"]):
         human.append("asks for a very large quantity")
-    if not human and confidence < HUMAN_BELOW:
+    by_model, cutoff = False, HUMAN_BELOW
+    if classifier and not human and text:
+        best, confidence, cutoff = classifier(text)
+        by_model = True
+        if best == "needs_human":
+            human.append("does not look like an order, payment, delivery, change, complaint or product message")
+        elif confidence < cutoff:
+            human.append("is not clear enough for the trained model to place")
+    elif not human and confidence < HUMAN_BELOW:
         human.append("does not match any category clearly enough")
 
     chosen = category or ("needs_human" if human else best)
@@ -152,13 +165,13 @@ def triage(text, sender="", category=None):
     return {
         "text": text, "sender": sender, "language": language,
         "category": chosen, "category_label": CATEGORIES[chosen],
-        "set_by_person": bool(category),
+        "set_by_person": bool(category), "by_model": by_model and not category,
         "confidence": confidence,
-        "confidence_label": "strong" if confidence >= 0.75 else "fair" if confidence >= HUMAN_BELOW else "weak",
+        "confidence_label": "strong" if confidence >= max(0.75, cutoff) else "fair" if confidence >= cutoff else "weak",
         "priority": priority, "priority_reason": priority_reason,
         "why": why.get(chosen, []), "human_reasons": human,
         "also": [CATEGORIES[c] for c in also],
-        "best_guess": CATEGORIES[best] if human and scores[best] >= 2 else None,
+        "best_guess": CATEGORIES[best] if human and best != "needs_human" and (by_model or scores[best] >= 2) else None,
         "extracted": info, "missing": missing, "notes": notes,
         "draft": draft(chosen, info, missing, language, flags),
     }

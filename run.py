@@ -25,7 +25,8 @@ class Problem(Exception):
 class Queue:
     """Everything lives in memory and is gone when the demo stops."""
 
-    def __init__(self):
+    def __init__(self, classifier=None):
+        self.classifier = classifier
         self.lock = threading.RLock()
         self.reset()
 
@@ -36,7 +37,7 @@ class Queue:
                 self._add(s["text"], s["sender"], s["time"])
 
     def _add(self, text, sender, time):
-        row = triage(text, sender)
+        row = triage(text, sender, classifier=self.classifier)
         row.update(id=self.next_id, time=time, status="waiting", reply=row["draft"])
         self.items[self.next_id] = row
         self.next_id += 1
@@ -145,18 +146,22 @@ def make_handler(queue):
     return Handler
 
 
-def make_server(port=8000):
-    return ThreadingHTTPServer(("127.0.0.1", port), make_handler(Queue()))
+def make_server(port=8000, classifier=None):
+    return ThreadingHTTPServer(("127.0.0.1", port), make_handler(Queue(classifier)))
 
 
-if __name__ == "__main__":
+def main(classifier=None):
     port = int(sys.argv[1]) if len(sys.argv) > 1 else 8000
     try:
-        server = make_server(port)
+        server = make_server(port, classifier)
     except OSError:
-        sys.exit(f"Port {port} is busy. Try another one: python3 run.py {port + 1}")
+        sys.exit(f"Port {port} is busy. Try another one, for example {port + 1}, after the command.")
     print(f"Order triage demo: http://127.0.0.1:{port}\nPress Ctrl and C to stop.", flush=True)
     try:
         server.serve_forever()
     except KeyboardInterrupt:
         print("\nStopped.")
+
+
+if __name__ == "__main__":
+    main()

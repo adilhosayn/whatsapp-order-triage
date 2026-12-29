@@ -1,0 +1,784 @@
+{
+ "cutoff": 0.5,
+ "dev": {
+  "right": 342,
+  "wrong_pile": 54,
+  "extra_human": 68,
+  "total": 464,
+  "misses": [
+   {
+    "text": "sir paise zyada le liye rider ne!!",
+    "expect": "complaint",
+    "got": "payment"
+   },
+   {
+    "text": "rider ne badtameezi ki ji",
+    "expect": "complaint",
+    "got": "delivery"
+   },
+   {
+    "text": "Ordr #1641 ka status bata dein ji",
+    "expect": "delivery",
+    "got": "change_cancel"
+   },
+   {
+    "text": "bhai dilivery subah ke bajaye sham ko karwa dein oder no 1314",
+    "expect": "change_cancel",
+    "got": "delivery"
+   },
+   {
+    "text": "Hi saiz small kar dein pehle wala nahi",
+    "expect": "change_cancel",
+    "got": "needs_human"
+   },
+   {
+    "text": "rider ne badtameezi ki",
+    "expect": "complaint",
+    "got": "delivery"
+   },
+   {
+    "text": "Sunein stitched hai ya unstitched",
+    "expect": "product_question",
+    "got": "complaint"
+   },
+   {
+    "text": "Hello dupatta ka kapra kaisa h",
+    "expect": "product_question",
+    "got": "needs_human"
+   },
+   {
+    "text": "sir oder bheja h ya nahi bata dein",
+    "expect": "delivery",
+    "got": "needs_human"
+   },
+   {
+    "text": "galat saiz bheaj hai aap ne",
+    "expect": "complaint",
+    "got": "needs_human"
+   },
+   {
+    "text": "Ji aaj parsal aana ta nahi aaya",
+    "expect": "delivery",
+    "got": "needs_human"
+   },
+   {
+    "text": "Aoa cod ki jagaheasypaisa kr dein oder no 1718 ji",
+    "expect": "change_cancel",
+    "got": "payment"
+   },
+   {
+    "text": "bhia rider ne badtameezi ki",
+    "expect": "complaint",
+    "got": "delivery"
+   },
+   {
+    "text": "baji aj parsal aana tha nahi aya bata dein",
+    "expect": "delivery",
+    "got": "needs_human"
+   },
+   {
+    "text": "bhai stitched he ya unstitched shukriya",
+    "expect": "product_question",
+    "got": "complaint"
+   },
+   {
+    "text": "Assalam o alaikum please book suit laal size 37",
+    "expect": "new_order",
+    "got": "needs_human"
+   },
+   {
+    "text": "Bhai orderbheja hai ya nahi",
+    "expect": "delivery",
+    "got": "complaint"
+   },
+   {
+    "text": "Salam kitne din lagte hain islamabad ke ilye ji",
+    "expect": "delivery",
+    "got": "product_question"
+   },
+   {
+    "text": "baji order 1603 ka status bata dain",
+    "expect": "delivery",
+    "got": "needs_human"
+   },
+   {
+    "text": "Sunein shikayat h ap se",
+    "expect": "complaint",
+    "got": "needs_human"
+   },
+   {
+    "text": "ji delivery subah ke bajaye sham ko karwa dein order no 1046!!",
+    "expect": "change_cancel",
+    "got": "delivery"
+   },
+   {
+    "text": "Hello please book lawn suit black size small bata den",
+    "expect": "new_order",
+    "got": "needs_human"
+   },
+   {
+    "text": "assalam o alaikum order bheja hai ya nhi thanks",
+    "expect": "delivery",
+    "got": "complaint"
+   },
+   {
+    "text": "hi cantt area mn bhi delivery karte hain please",
+    "expect": "delivery",
+    "got": "needs_human"
+   },
+   {
+    "text": "order bheja hai ya nahi please",
+    "expect": "delivery",
+    "got": "complaint"
+   },
+   {
+    "text": "order bheja he ya nahin",
+    "expect": "delivery",
+    "got": "complaint"
+   },
+   {
+    "text": "Sir kahan ho",
+    "expect": "needs_human",
+    "got": "delivery"
+   },
+   {
+    "text": "sunein silai khul gayi he please",
+    "expect": "complaint",
+    "got": "needs_human"
+   },
+   {
+    "text": "Ji stitched hy ya unstitched shukriya",
+    "expect": "product_question",
+    "got": "complaint"
+   },
+   {
+    "text": "Salam shikayat hai aap se",
+    "expect": "complaint",
+    "got": "needs_human"
+   },
+   {
+    "text": "ji size 38 kar do pehle wala nahi??",
+    "expect": "change_cancel",
+    "got": "needs_human"
+   },
+   {
+    "text": "assalam o alaikum kahan ho",
+    "expect": "needs_human",
+    "got": "delivery"
+   },
+   {
+    "text": "bhai shipping to multan how much??",
+    "expect": "delivery",
+    "got": "needs_human"
+   },
+   {
+    "text": "hello shipping to sialkot how much plz",
+    "expect": "delivery",
+    "got": "product_question"
+   },
+   {
+    "text": "Hi size large kr dein pehle wala nahi bata dain",
+    "expect": "change_cancel",
+    "got": "needs_human"
+   },
+   {
+    "text": "advance kitna dena hoga ji",
+    "expect": "payment",
+    "got": "needs_human"
+   },
+   {
+    "text": "hi rider ne badtameezi ki ji",
+    "expect": "complaint",
+    "got": "delivery"
+   },
+   {
+    "text": "sunein kitne din lagte hen quetta keliye plz",
+    "expect": "delivery",
+    "got": "product_question"
+   },
+   {
+    "text": "sunein cacnel 1761 plz",
+    "expect": "change_cancel",
+    "got": "needs_human"
+   },
+   {
+    "text": "bhai cotton kurti men ke liye bhihai",
+    "expect": "product_question",
+    "got": "new_order"
+   },
+   {
+    "text": "Assalam o alaikum aaj parsal aana tha nahin aya??",
+    "expect": "delivery",
+    "got": "needs_human"
+   },
+   {
+    "text": "Sunein kitne din lagte hn sukkur ke liye jaldi",
+    "expect": "delivery",
+    "got": "needs_human"
+   },
+   {
+    "text": "Salam shawl men ke liye bhi hai!!",
+    "expect": "product_question",
+    "got": "new_order"
+   },
+   {
+    "text": "hi please fix this or give my money bck plz",
+    "expect": "complaint",
+    "got": "needs_human"
+   },
+   {
+    "text": "Bhai order bheja ha ya nahi??",
+    "expect": "delivery",
+    "got": "complaint"
+   },
+   {
+    "text": "sir cod ki jagha jazzcash kr dein order 1474??",
+    "expect": "change_cancel",
+    "got": "payment"
+   },
+   {
+    "text": "kurtis men ke liey bhi h ji",
+    "expect": "product_question",
+    "got": "new_order"
+   },
+   {
+    "text": "ji oder 1456ka status bata dein",
+    "expect": "delivery",
+    "got": "needs_human"
+   },
+   {
+    "text": "size 39 kar dain pehle wala nai ji",
+    "expect": "change_cancel",
+    "got": "needs_human"
+   },
+   {
+    "text": "Baij kitne din lagte hn islamabad ke liye plz",
+    "expect": "delivery",
+    "got": "needs_human"
+   },
+   {
+    "text": "bhai shikayat hai aap se ji",
+    "expect": "complaint",
+    "got": "needs_human"
+   },
+   {
+    "text": "Salam bhai shawl mangwana hai sukkur mein",
+    "expect": "new_order",
+    "got": "needs_human"
+   },
+   {
+    "text": "Sunein shawl ka kapra kaisa ha thanks",
+    "expect": "product_question",
+    "got": "needs_human"
+   },
+   {
+    "text": "Hi delivery subah ke bajaye sham ko karwa dein oder #1118 ji",
+    "expect": "change_cancel",
+    "got": "delivery"
+   },
+   {
+    "text": "Hello stitche dhy ya unstitched thanks",
+    "expect": "product_question",
+    "got": "complaint"
+   },
+   {
+    "text": "Is golden dark or light!!",
+    "expect": "product_question",
+    "got": "needs_human"
+   },
+   {
+    "text": "stitched hai ya unstitched jaldi",
+    "expect": "product_question",
+    "got": "complaint"
+   },
+   {
+    "text": "Kitny din lagte hain islamabad ke liye please",
+    "expect": "delivery",
+    "got": "needs_human"
+   },
+   {
+    "text": "Order bheja hy ya nahi!!",
+    "expect": "delivery",
+    "got": "complaint"
+   },
+   {
+    "text": "shipping t ofaisalabad how much thanks",
+    "expect": "delivery",
+    "got": "product_question"
+   },
+   {
+    "text": "PLZ BOOK KURTI SAFE SIZE XL",
+    "expect": "new_order",
+    "got": "product_question"
+   },
+   {
+    "text": "Aoa order no 1555 ka status bata dein",
+    "expect": "delivery",
+    "got": "change_cancel"
+   },
+   {
+    "text": "Aoa rider ne badtameezi ki thanks",
+    "expect": "complaint",
+    "got": "delivery"
+   },
+   {
+    "text": "advance kitna dena hoga pls",
+    "expect": "payment",
+    "got": "needs_human"
+   },
+   {
+    "text": "aaj parcel aan atha nahi aya plz",
+    "expect": "delivery",
+    "got": "needs_human"
+   },
+   {
+    "text": "baji kahan ho!!",
+    "expect": "needs_human",
+    "got": "delivery"
+   },
+   {
+    "text": "hello please book jhumkay grey size large ji",
+    "expect": "new_order",
+    "got": "needs_human"
+   },
+   {
+    "text": "new stock kab ayega shukryia",
+    "expect": "product_question",
+    "got": "needs_human"
+   },
+   {
+    "text": "ORDER 1328 KA STATUS BATA DEIN",
+    "expect": "delivery",
+    "got": "change_cancel"
+   },
+   {
+    "text": "paise zyada le liye rider e bata dain",
+    "expect": "complaint",
+    "got": "needs_human"
+   },
+   {
+    "text": "ADVANCE KITNA DNA HOGA",
+    "expect": "payment",
+    "got": "needs_human"
+   },
+   {
+    "text": "Ji kitnay din lagte hain karachi ke liye ji",
+    "expect": "delivery",
+    "got": "product_question"
+   },
+   {
+    "text": "shikayat he aap se jaldi",
+    "expect": "complaint",
+    "got": "needs_human"
+   },
+   {
+    "text": "delivery subah ke bajaye sham ko karwa dain order #1115",
+    "expect": "change_cancel",
+    "got": "delivery"
+   },
+   {
+    "text": "silai khlu gayi hai shukriya",
+    "expect": "complaint",
+    "got": "needs_human"
+   },
+   {
+    "text": "Sunein please book dupatty white size xl",
+    "expect": "new_order",
+    "got": "product_question"
+   },
+   {
+    "text": "Aoa shipping to sialkot how much thanks",
+    "expect": "delivery",
+    "got": "product_question"
+   },
+   {
+    "text": "Aoa shipping to lahore how much thanks",
+    "expect": "delivery",
+    "got": "product_question"
+   },
+   {
+    "text": "cantt area main bhi delivery karte hain!!",
+    "expect": "delivery",
+    "got": "needs_human"
+   },
+   {
+    "text": "sunein black ki jagha green kar dein shukriya",
+    "expect": "change_cancel",
+    "got": "needs_human"
+   },
+   {
+    "text": "ji cantt area main bhi dilivery karte hain jaldi",
+    "expect": "delivery",
+    "got": "needs_human"
+   },
+   {
+    "text": "assalam o alaikum shikayat hai aap se",
+    "expect": "complaint",
+    "got": "needs_human"
+   },
+   {
+    "text": "hello shikayat he aap se??",
+    "expect": "complaint",
+    "got": "needs_human"
+   },
+   {
+    "text": "aoa pls book shawl safed size 37 bata dein",
+    "expect": "new_order",
+    "got": "needs_human"
+   },
+   {
+    "text": "kitnypaise bhejne hain total ji",
+    "expect": "payment",
+    "got": "needs_human"
+   },
+   {
+    "text": "Kitne din lagte hn islamabda ke liye",
+    "expect": "delivery",
+    "got": "product_question"
+   },
+   {
+    "text": "Hi order bheja hai ya nahi please",
+    "expect": "delivery",
+    "got": "complaint"
+   },
+   {
+    "text": "shipping to gujra how much",
+    "expect": "delivery",
+    "got": "product_question"
+   },
+   {
+    "text": "Hi delivery subah ke bajaye sham ko karwa dein oder 1267 ji",
+    "expect": "change_cancel",
+    "got": "delivery"
+   },
+   {
+    "text": "Sir please fix this or give my money back thanks",
+    "expect": "complaint",
+    "got": "needs_human"
+   },
+   {
+    "text": "hi size 39 kar dein pehle wala nahi!!",
+    "expect": "change_cancel",
+    "got": "needs_human"
+   },
+   {
+    "text": "aoa please fix this or give my money back plz",
+    "expect": "complaint",
+    "got": "needs_human"
+   },
+   {
+    "text": "sunein aaj parsal aana tha nhi aya",
+    "expect": "delivery",
+    "got": "needs_human"
+   },
+   {
+    "text": "kitne din lagte hn islamabad ke liye plz",
+    "expect": "delivery",
+    "got": "needs_human"
+   },
+   {
+    "text": "advance kina dena hoga jaldi",
+    "expect": "payment",
+    "got": "needs_human"
+   },
+   {
+    "text": "Aoa shikayat hy aap se",
+    "expect": "complaint",
+    "got": "needs_human"
+   },
+   {
+    "text": "assalam o alaikum kya qiston mein paymtn ho sakti he",
+    "expect": "payment",
+    "got": "product_question"
+   },
+   {
+    "text": "SUNEIN GARAM CHADAR MEN KE LIYE BHI HAI",
+    "expect": "product_question",
+    "got": "new_order"
+   },
+   {
+    "text": "baji please fix this or give my money back please",
+    "expect": "complaint",
+    "got": "needs_human"
+   },
+   {
+    "text": "hi rider ne badtameezi ki",
+    "expect": "complaint",
+    "got": "delivery"
+   },
+   {
+    "text": "assalam o alaikum kitne paise bhejne hain total",
+    "expect": "payment",
+    "got": "needs_human"
+   },
+   {
+    "text": "sunein stitched hy ya unstitched",
+    "expect": "product_question",
+    "got": "complaint"
+   },
+   {
+    "text": "Sunein aaj prcel aana tha nahin aya please",
+    "expect": "delivery",
+    "got": "needs_human"
+   },
+   {
+    "text": "hi stitched he ya unstitched",
+    "expect": "product_question",
+    "got": "complaint"
+   },
+   {
+    "text": "Cantt area mein bhi delivery karte hain",
+    "expect": "delivery",
+    "got": "needs_human"
+   },
+   {
+    "text": "Hello please fix this or give my money back",
+    "expect": "complaint",
+    "got": "needs_human"
+   },
+   {
+    "text": "Hello advance kitna dena hoga bata dein",
+    "expect": "payment",
+    "got": "needs_human"
+   },
+   {
+    "text": "advance kitna dena hoga",
+    "expect": "payment",
+    "got": "needs_human"
+   },
+   {
+    "text": "Stitched hai ya unstitched??",
+    "expect": "product_question",
+    "got": "complaint"
+   },
+   {
+    "text": "Sir aaj prcel aana tha nai aya",
+    "expect": "delivery",
+    "got": "needs_human"
+   },
+   {
+    "text": "Meri taraf se ek sut ka ordr",
+    "expect": "new_order",
+    "got": "needs_human"
+   },
+   {
+    "text": "Assalam o alaikum advance kitna dena hoga!!",
+    "expect": "payment",
+    "got": "needs_human"
+   },
+   {
+    "text": "hi suit men ke liye bhi hai jaldi",
+    "expect": "product_question",
+    "got": "new_order"
+   },
+   {
+    "text": "assalam o alaikum rider ne badtameezi ki shukriya",
+    "expect": "complaint",
+    "got": "delivery"
+   },
+   {
+    "text": "Hello shikyaat hy aap se bata dein",
+    "expect": "complaint",
+    "got": "needs_human"
+   },
+   {
+    "text": "please fix this or give my money back",
+    "expect": "complaint",
+    "got": "needs_human"
+   },
+   {
+    "text": "Ji advance kitnad ena hoga bata dein",
+    "expect": "payment",
+    "got": "needs_human"
+   },
+   {
+    "text": "Paise zyada le liye rider ne ji",
+    "expect": "complaint",
+    "got": "needs_human"
+   },
+   {
+    "text": "Assalam o alaikum shikayat hai aap se??",
+    "expect": "complaint",
+    "got": "needs_human"
+   },
+   {
+    "text": "khussa ka sole pehle din hi nikal gaya, itni bekar quality",
+    "expect": "complaint",
+    "got": "needs_human"
+   },
+   {
+    "text": "I ordered 2 kurtis but only 1 kurti was in the box",
+    "expect": "complaint",
+    "got": "needs_human"
+   },
+   {
+    "text": "suit dhone ke baad sikur gaya hai, ab kya karun",
+    "expect": "complaint",
+    "got": "product_question"
+   }
+  ]
+ },
+ "test": {
+  "right": 39,
+  "wrong_pile": 16,
+  "extra_human": 15,
+  "total": 70,
+  "misses": [
+   {
+    "text": "Can I get four pairs of jhumkas for my nieces, golden ones. Will share address when you reply",
+    "expect": "new_order",
+    "got": "change_cancel"
+   },
+   {
+    "text": "Amount has gone from my HBL app, ref 88120034561",
+    "expect": "payment",
+    "got": "needs_human"
+   },
+   {
+    "text": "half abhi de dun aur baqi parcel milne pe, chalega?",
+    "expect": "payment",
+    "got": "delivery"
+   },
+   {
+    "text": "receipt laga di hai upar, 1061 ke against hai",
+    "expect": "payment",
+    "got": "complaint"
+   },
+   {
+    "text": "Done from my side, 3,200 jazz. kindly verify",
+    "expect": "payment",
+    "got": "needs_human"
+   },
+   {
+    "text": "1057 nikla ya abhi wahin para hai",
+    "expect": "delivery",
+    "got": "complaint"
+   },
+   {
+    "text": "Rider ka number mil sakta hai? ghar pe hun aaj",
+    "expect": "delivery",
+    "got": "payment"
+   },
+   {
+    "text": "bhai kal ka keh rahe thay aaj bhi koi nahi aya parcel le kar",
+    "expect": "delivery",
+    "got": "complaint"
+   },
+   {
+    "text": "gaon mein bhi pohanch jata hai ya sirf shehar",
+    "expect": "delivery",
+    "got": "product_question"
+   },
+   {
+    "text": "Kitna extra lagega Karachi bhejne ka",
+    "expect": "delivery",
+    "got": "product_question"
+   },
+   {
+    "text": "itwar ko bhi dete hain ghar pe ya nahi",
+    "expect": "delivery",
+    "got": "change_cancel"
+   },
+   {
+    "text": "mere khussay kis din tak hath mein honge",
+    "expect": "delivery",
+    "got": "product_question"
+   },
+   {
+    "text": "abhi bheja to nahi na? us mein white ki bajaye black rakh dein",
+    "expect": "change_cancel",
+    "got": "needs_human"
+   },
+   {
+    "text": "1059 mein quantity 2 se 3 kar dijiye",
+    "expect": "change_cancel",
+    "got": "needs_human"
+   },
+   {
+    "text": "mera number likhne mein ghalti hui, aakhir mein 45 hai 54 nahi",
+    "expect": "change_cancel",
+    "got": "needs_human"
+   },
+   {
+    "text": "rehne dein bhai ab nahi lena, 1071 wala",
+    "expect": "change_cancel",
+    "got": "needs_human"
+   },
+   {
+    "text": "38 tang hoga shayad, 39 bhej dena us order mein",
+    "expect": "change_cancel",
+    "got": "needs_human"
+   },
+   {
+    "text": "jhumkay hata dein order se baqi sab theek hai",
+    "expect": "change_cancel",
+    "got": "needs_human"
+   },
+   {
+    "text": "Please hold my parcel till the 10th, I am out of the city",
+    "expect": "change_cancel",
+    "got": "delivery"
+   },
+   {
+    "text": "ek shawl aur dal dein 1068 wale mein",
+    "expect": "change_cancel",
+    "got": "new_order"
+   },
+   {
+    "text": "Only the shirt and trouser were inside, dupatta was not there",
+    "expect": "complaint",
+    "got": "needs_human"
+   },
+   {
+    "text": "3 din se msg dekh ke chor dete hain, yeh kya tareeqa hai",
+    "expect": "complaint",
+    "got": "needs_human"
+   },
+   {
+    "text": "jhumka ka hook pehle se tuta hua tha",
+    "expect": "complaint",
+    "got": "needs_human"
+   },
+   {
+    "text": "Your rider was so rude to my father",
+    "expect": "complaint",
+    "got": "delivery"
+   },
+   {
+    "text": "paisay le liye aur ab phone bhi nahi uthate",
+    "expect": "complaint",
+    "got": "change_cancel"
+   },
+   {
+    "text": "shawl has a hole near the border",
+    "expect": "complaint",
+    "got": "needs_human"
+   },
+   {
+    "text": "khussay 41 tak atay hain ya us se baray bhi",
+    "expect": "product_question",
+    "got": "needs_human"
+   },
+   {
+    "text": "Do the lawn suits come stitched",
+    "expect": "product_question",
+    "got": "complaint"
+   },
+   {
+    "text": "2 lene pe kuch kam ho ga?",
+    "expect": "product_question",
+    "got": "needs_human"
+   },
+   {
+    "text": "can I see how the maroon one looks in daylight",
+    "expect": "product_question",
+    "got": "needs_human"
+   },
+   {
+    "text": "koi naukri hai aap ki dukaan pe",
+    "expect": "needs_human",
+    "got": "product_question"
+   }
+  ]
+ }
+}
